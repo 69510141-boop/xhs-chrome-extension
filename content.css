@@ -1,0 +1,65 @@
+/* content.css - 注入样式 */
+
+#xhs-helper-toolbar {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  z-index: 999999;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+}
+
+.xhs-toolbar-inner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: white;
+  border-radius: 24px;
+  padding: 8px 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  border: 1px solid #f0f0f0;
+}
+
+.xhs-logo { font-size: 18px; }
+
+.xhs-btn {
+  padding: 5px 12px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  background: #ff2442;
+  color: white;
+  transition: all 0.2s;
+}
+
+.xhs-btn:hover { background: #e01f3a; transform: scale(1.05); }
+
+.xhs-btn-close {
+  background: #f5f5f5;
+  color: #999;
+  padding: 5px 8px;
+}
+
+.xhs-btn-close:hover { background: #eee; color: #333; }
+
+.xhs-toast {
+  position: fixed;
+  bottom: 140px;
+  right: 20px;
+  z-index: 9999999;
+  background: rgba(0,0,0,0.75);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+  animation: xhs-fade 2.5s ease forwards;
+}
+
+@keyframes xhs-fade {
+  0% { opacity: 0; transform: translateY(10px); }
+  15% { opacity: 1; transform: translateY(0); }
+  75% { opacity: 1; }
+  100% { opacity: 0; }
+}

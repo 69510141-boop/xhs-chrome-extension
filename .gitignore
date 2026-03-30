@@ -1,0 +1,5 @@
+# Byte-Order Mark
+node_modules/
+.DS_Store
+*.log
+dist/
